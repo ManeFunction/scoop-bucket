@@ -2,10 +2,11 @@
 
 ## How do I install these apps?
 
-`scoop install manefunction/<app>`
-
-Or add this bucket to Scoop: `scoop bucket add manefunction https://github.com/ManeFunction/scoop-bucket`,
-then: `scoop install <app>`, once the bucket is added.
+Add this bucket to Scoop with: 
+```
+scoop bucket add manefunction https://github.com/ManeFunction/scoop-bucket
+```
+then: `scoop install <app>` to install the package.
 
 ## Available Apps
 
