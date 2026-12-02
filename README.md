@@ -6,7 +6,7 @@ Add this bucket to Scoop with:
 ```
 scoop bucket add manefunction https://github.com/ManeFunction/scoop-bucket
 ```
-then: `scoop install <app>` to install the package.
+then: `scoop install manefunction/<app>` to install the package.
 
 ## Available Apps
 
